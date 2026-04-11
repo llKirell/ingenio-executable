@@ -50,3 +50,7 @@ salidas/
 # OS
 Thumbs.db
 .DS_Store
+
+# Generated installers
+installer/output/*.exe
+
